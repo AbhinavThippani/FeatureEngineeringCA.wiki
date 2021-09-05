@@ -115,7 +115,7 @@ text = bars.mark_text(
     title = "Number of articles in each category",
 )
 ```
-![artcles_number](https://user-images.githubusercontent.com/30667531/132132345-65c92a31-371a-4705-b5eb-ceef2970e87c.png)
+![categories_articles](https://user-images.githubusercontent.com/90108087/132138814-29d1ff73-b89d-429a-a98b-7beadfa754ef.png)
 
 ```
 # % of articles in each category
@@ -149,7 +149,7 @@ text = bars.mark_text(
 )
 
 ```
-![artcles_percent](https://user-images.githubusercontent.com/30667531/132132348-b0ef24f6-8fe2-472c-a08a-7e2b5405ac4f.png)
+![categories_percent](https://user-images.githubusercontent.com/90108087/132138817-ef2dfaf4-fced-4e9e-be06-5231020cc35a.png)
 
 ```
 # News length by category
@@ -159,7 +159,7 @@ plt.figure(figsize=(12.8,6))
 sns.distplot(df['News_length']).set_title('News length distribution');
 
 ```
-![art_length](https://user-images.githubusercontent.com/30667531/132132351-98624dce-08c1-40c6-83d5-c6f2c53b7062.png)
+![bar_length](https://user-images.githubusercontent.com/90108087/132138813-c7876a31-6600-4677-956f-9e6de2049b4b.png)
 
 ```
 # Let's remove from the 95% percentile onwards to better appreciate the histogram:
@@ -170,7 +170,7 @@ plt.figure(figsize=(12.8,6))
 sns.distplot(df_95['News_length']).set_title('News length distribution');
 
 ```
-![art_length_dist](https://user-images.githubusercontent.com/30667531/132132354-da816ef0-b773-4046-8005-d8a20eef1350.png)
+![Height_bar](https://user-images.githubusercontent.com/90108087/132138818-5c32ef5e-b969-4a7d-b008-6644843e09fe.png)
 
 ```
 # Let's now plot a boxplot:
@@ -179,7 +179,7 @@ plt.figure(figsize=(12.8,6))
 sns.boxplot(data=df_95, x='Category', y='News_length');
 
 ```
-![box_plot](https://user-images.githubusercontent.com/30667531/132132355-73e4743c-4eb5-4e16-a72c-54a4d33c119c.png)
+![plotting_boxes](https://user-images.githubusercontent.com/90108087/132138819-c6fcd4ae-594f-4e02-8272-254ff03a3d52.png)
 
 ```
 # We'll save the dataset:
@@ -553,8 +553,7 @@ print(accuracy_score(labels_test, rfc_pred))
 print("Classification report")
 print(classification_report(labels_test,rfc_pred))
 ```
-![RF_CR](https://user-images.githubusercontent.com/30667531/132133963-c3231a59-66de-42a9-bc2c-85d773509bcc.JPG)
-
+![Algo_CR](https://user-images.githubusercontent.com/90108087/132138811-1769cc34-1226-445d-a240-86c05c142b30.JPG)
 ```
 # Confusion matrix
 
@@ -571,7 +570,8 @@ plt.xlabel('Actual')
 plt.title('Confusion matrix')
 plt.show()
 ```
-![RF_CM](https://user-images.githubusercontent.com/30667531/132133969-6fc268b2-8a79-4b49-841e-b25626773e90.png)
+![Algo_naive_CM](https://user-images.githubusercontent.com/90108087/132138812-ac3fa199-16a0-40ff-8724-30e522ce25d9.png)
+
 
 ```
 # Let's save the model and this dataset:
@@ -737,7 +737,7 @@ print(accuracy_score(labels_test, svc_pred))
 print("Classification report")
 print(classification_report(labels_test,svc_pred))
 ```
-![SVM_CR](https://user-images.githubusercontent.com/30667531/132134217-fad5cc75-0fd4-42af-84be-0d891416595e.JPG)
+![Report_Values](https://user-images.githubusercontent.com/90108087/132138821-de71911e-e3d2-44d5-ba1a-7b3a5af47341.JPG)
 
 ```
 # confusion matrix
@@ -755,7 +755,7 @@ plt.xlabel('Actual')
 plt.title('Confusion matrix')
 plt.show()
 ```
-![svm_CM](https://user-images.githubusercontent.com/30667531/132134219-b4add8fb-b5f0-4bf5-912a-0dac8d8f7cd3.png)
+![categories_data](https://user-images.githubusercontent.com/90108087/132138816-3abd59d7-a2e6-48f2-aca9-aa373253437d.png)
 
 ```
 Let's save the model and this dataset:
@@ -833,8 +833,7 @@ print(accuracy_score(labels_test, mnbc_pred))
 print("Classification report")
 print(classification_report(labels_test,mnbc_pred))
 ```
-![Naive_CR](https://user-images.githubusercontent.com/30667531/132134327-1615b4a3-e54a-41c1-bd33-a6d2c4c0b0b4.JPG)
-
+![Sets_values](https://user-images.githubusercontent.com/90108087/132138823-fbb8fa2b-397e-43e2-94c0-56b5e6e11d48.JPG)
 ```
 aux_df = df[['Category', 'Category_Code']].drop_duplicates().sort_values('Category_Code')
 conf_matrix = confusion_matrix(labels_test, mnbc_pred)
@@ -850,7 +849,7 @@ plt.title('Confusion matrix')
 plt.show()
 
 ```
-![naive_CM](https://user-images.githubusercontent.com/30667531/132134328-3415e1b8-e67a-4efd-8ff1-8ee9204d3c85.png)
+![predict_matrix](https://user-images.githubusercontent.com/90108087/132138820-3e61f1b0-0b7a-491f-b441-60c8c43cdcc3.png)
 ```
 # Let's save the model and this dataset:
 
